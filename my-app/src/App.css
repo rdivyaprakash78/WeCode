@@ -1,0 +1,41 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.main-body {
+  display: flex;
+  width: 100%;
+  height: 90%;
+}
+
+.top-header {
+  height: 10%;
+  width: 100%;
+}
+
+.chat-component-pane {
+  flex: none;
+  max-width: 40%;
+  min-width: 29.5%;
+  padding: 10px 10px 10px 10px;
+  background-color: rgb(244, 241, 241);
+}
+
+.resizer {
+  width: 0.5%;
+  height: 100%;
+  background-color: rgb(202, 202, 201);
+  cursor: col-resize;
+  flex-shrink: 0;
+}
+
+.code-and-testcase-panes {
+  width: 70%;
+  min-width: 59.5%;
+  background-color: rgb(244, 241, 241);
+}
